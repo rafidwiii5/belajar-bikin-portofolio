@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portofolio | Rafi Dwi Kurniawan</title>
+    <link rel="stylesheet" href="style.css"
+    </head>
+    <body>
+        <nav>
+            <h1>Portofolio Saya</h1>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#contact">Kontak</a></li>
+
+            </ul>
+        </nav>
+        <section id="home" class="hero">
+            <h1>Halo, <span>Saya Rafi Dwi Kurniawan</span></h2>
+            <p>Web Developer | Programmer | Tech Enthusiast</p>
+            <button onclick="scrollToContact()">Hubungi Saya</button> 
+
+        </section>
+
+        <section id="about" class="section">
+            <h2>Tentang Saya</h2>
+            <p>Saya Merupakah Mahasiswa Teknik Industri Di UNSIKA</p>
+        </section>
+
+        <section id="Projects" class="section">
+            <h2>Projects</h2>
+            <p>Beberapa proyek yang telah saya kerjakan.</p>
+
+            <div class="project-list">
+                <div class="card">
+                    <h3>Project 1</h3>
+                    <p>Personal link website built using HTML and CSS.</p>
+
+                </div>
+                <div class="card">
+                    <h3>Project 2</h3>
+                    <p>.....</p>
+
+                </div>
+                <div class="card">
+                    <h3>Project 3</h3>
+                    <p>......</p>
+                    
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Kontak Saya</h2>
+
+            <form id="contactForm">
+                <input type="text" placeholder="Masukan Nama" required/>
+                <input type="email" placeholder="Masukan Email" required/>
+                <textarea placeholder="Tulis Pesan Anda" required></textarea>
+                <button type="submit">Kirim</button>
+
+            </form>
+
+            <p id="message" class="message"></p>
+
+        </section>
+
+        <footer>
+            <p>&COPY; 2026 Rafi Dwi Kurniawan. All rights reserved.</p>
+        </footer>
+
+    </body>
+    <script src="./script.js"></script>
